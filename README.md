@@ -58,4 +58,4 @@ GEMINI_API_KEY = "your-key-here"
 
 - `app.py` – the Streamlit chat app
 - `requirements.txt` – libraries needed
-- `study_buddy.ipynb` – first tests of the API and the prompts
+- `study_buddy_bot.ipynb` – first tests of the API and the prompts
