@@ -2,7 +2,7 @@
 
 A chat app that turns study notes into quiz, flashcards or a simple explanation, and answers follow-up questions about the notes. Built with Python, Streamlit and the Google Gemini API.
 
-[Live demo](add-link-after-deployment)
+[Live demo](https://study-buddy-bot.streamlit.app)
 
 ## Screenshot
 
